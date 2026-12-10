@@ -2,7 +2,7 @@ import os
 import sys
 
 TEXT = (
-    "Did you eat? Don't say yes, I can hear the fridge is closed. There's rice, "
+    "Did you eat? Don't say yes, I didn't hear the fridge. There's rice, "
     "there's egg, there's Sunday's chicken, who are you saving it for, the "
     "neighbour? Eat. Call your sister, she also doesn't eat."
 )
